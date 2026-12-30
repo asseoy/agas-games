@@ -2,9 +2,10 @@
 // k folder · n name · d one line · w size on the wall · t shelves · p where to look in the picture · mb first download · q address of the light mode · neu new
 export const SHELVES=[['all','הכול'],['fast','מהירות'],['quest','הרפתקאות'],['fight','קרבות'],['fun','מצחיקים']];
 export const GAMES=[
-{k:'rio',n:'Skybound: Rio',d:'גלשן מעל ריו, מהרמפה של הפסל ועד החול.',w:2,t:'fast quest',p:'50% 62%',mb:9,q:'low',neu:1},
+{k:'shesh',n:'שש־בש',d:'חמישה יריבים, קוביות אמיתיות, וסבא אחד שכמעט לא טועה.',w:2,t:'fun',p:'36% 6%',mb:4,q:'low',neu:1},
+{k:'rio',n:'Skybound: Rio',d:'גלשן מעל ריו, מהרמפה של הפסל ועד החול.',w:2,t:'fast quest',p:'50% 62%',mb:9,q:'low'},
 {k:'drift',n:'דריפט',d:'כביש אחד, תהום אחת, לילה וגשם.',w:1.7,t:'fast',p:'50% 60%',mb:4,q:'0'},
-{k:'cart',n:'Cart Chaos',d:'עגלת סופר, מדרון ארוך, ומישהו יושב בפנים.',w:1.7,t:'fast fun',p:'28% 45%',mb:6,q:'low',neu:1},
+{k:'cart',n:'Cart Chaos',d:'עגלת סופר, מדרון ארוך, ומישהו יושב בפנים.',w:1.7,t:'fast fun',p:'28% 45%',mb:4,q:'low',neu:1},
 {k:'shred',n:'מגרסה',d:'מפילים דברים פנימה ומשדרגים את השיניים.',w:1,t:'fun',p:'52% 50%',mb:11,q:'0'},
 {k:'fall',n:'אל תיפול',d:'מטפסים על ערמת רהיטים עד הירח.',w:1,t:'quest fun',p:'45% 60%',mb:35,q:'0'},
 {k:'surf',n:'נחשול',d:'גל שלא נגמר וצינור שנסגר מאחוריך.',w:1.7,t:'fast',p:'40% 50%',mb:2,q:'0'},
