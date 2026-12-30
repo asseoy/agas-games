@@ -2,6 +2,7 @@
 // k folder · n name · d one line · w size on the wall · t shelves · p where to look in the picture · mb first download · q address of the light mode · neu new
 export const SHELVES=[['all','הכול'],['fast','מהירות'],['quest','הרפתקאות'],['fight','קרבות'],['fun','מצחיקים']];
 export const GAMES=[
+{k:'milli',n:'מילימטר',d:'קו אחד, שני חלקים שווים. בערך.',w:2,t:'fun',p:'34% 50%',mb:1,q:'low',neu:1},
 {k:'boy',n:'שליח',d:'הבטיחו לו עשר דקות. אותו אף אחד לא שאל.',w:2,t:'fast fun',p:'50% 42%',mb:3,q:'low',neu:1},
 {k:'shesh',n:'שש־בש',d:'חמישה יריבים, קוביות אמיתיות, וסבא אחד שכמעט לא טועה.',w:2,t:'fun',p:'36% 6%',mb:4,q:'low',neu:1},
 {k:'rio',n:'Skybound: Rio',d:'גלשן מעל ריו, מהרמפה של הפסל ועד החול.',w:2,t:'fast quest',p:'50% 62%',mb:9,q:'low'},
