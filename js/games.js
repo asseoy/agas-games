@@ -2,10 +2,11 @@
 // k folder · n name · d one line · w size on the wall · t shelves · p where to look in the picture · mb first download · q address of the light mode · neu new
 export const SHELVES=[['all','הכול'],['fast','מהירות'],['quest','הרפתקאות'],['fight','קרבות'],['fun','מצחיקים']];
 export const GAMES=[
+{k:'row',n:'שורה אחרונה',d:'נייר, פח, ומורה שמסתובב בדיוק כשלא צריך.',w:2,t:'fun fast quest',p:'64% 46%',mb:4,q:'low',neu:1},
 {k:'gula',n:'גולה',d:'גולת זכוכית, מסלול באוויר, ואין מי שיתפוס אותה.',w:2,t:'fast fun quest',p:'62% 62%',mb:1,q:'low',neu:1},
 {k:'block',n:'חסמו אותי',d:'שמונים חניונים. האוטו האדום שלכם, והוא תמיד בפנים.',w:2,t:'fun quest',p:'62% 55%',mb:4,q:'low',neu:1},
 {k:'foot',n:'דקה 90',d:'נשארה דקה, הכדור אצלך. מציירים את הבעיטה באצבע.',w:2,t:'fast fun',p:'50% 60%',mb:1,q:'low',neu:1},
-{k:'milli',n:'מילימטר',d:'קו אחד, שני חלקים שווים. בערך.',w:2,t:'fun',p:'34% 50%',mb:1,q:'low',neu:1},
+{k:'milli',n:'מילימטר',d:'קו אחד, שני חלקים שווים. בערך.',w:2,t:'fun',p:'34% 50%',mb:1,q:'low'},
 {k:'boy',n:'שליח',d:'הבטיחו לו עשר דקות. אותו אף אחד לא שאל.',w:2,t:'fast fun',p:'50% 42%',mb:3,q:'low'},
 {k:'shesh',n:'שש־בש',d:'חמישה יריבים, קוביות אמיתיות, וסבא אחד שכמעט לא טועה.',w:2,t:'fun',p:'36% 6%',mb:4,q:'low'},
 {k:'rio',n:'Skybound: Rio',d:'גלשן מעל ריו, מהרמפה של הפסל ועד החול.',w:2,t:'fast quest',p:'50% 62%',mb:9,q:'low'},
