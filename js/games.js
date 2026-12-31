@@ -2,6 +2,7 @@
 // k folder · n name · d one line · w size on the wall · t shelves · p where to look in the picture · mb first download · q address of the light mode · neu new
 export const SHELVES=[['all','הכול'],['fast','מהירות'],['quest','הרפתקאות'],['fight','קרבות'],['fun','מצחיקים']];
 export const GAMES=[
+{k:'shuk',n:'הכול בשקל!',d:'שני פירות זהים הופכים לאחד גדול. ככה עד האבטיח.',w:2,t:'fun quest',p:'46% 60%',mb:1,q:'low',neu:1},
 {k:'row',n:'שורה אחרונה',d:'נייר, פח, ומורה שמסתובב בדיוק כשלא צריך.',w:2,t:'fun fast quest',p:'64% 46%',mb:4,q:'low',neu:1},
 {k:'gula',n:'גולה',d:'גולת זכוכית, מסלול באוויר, ואין מי שיתפוס אותה.',w:2,t:'fast fun quest',p:'62% 62%',mb:1,q:'low',neu:1},
 {k:'block',n:'חסמו אותי',d:'שמונים חניונים. האוטו האדום שלכם, והוא תמיד בפנים.',w:2,t:'fun quest',p:'62% 55%',mb:4,q:'low',neu:1},
