@@ -2,6 +2,7 @@
 // k folder · n name · d one line · w size on the wall · t shelves · p where to look in the picture · mb first download · q address of the light mode · neu new
 export const SHELVES=[['all','הכול'],['fast','מהירות'],['quest','הרפתקאות'],['fight','קרבות'],['fun','מצחיקים']];
 export const GAMES=[
+{k:'moto',n:'לוע',d:'אופנוע על הר געש. לולאות, צינורות לבה, וברך על האספלט.',w:2,t:'fast quest',p:'62% 45%',mb:4,q:'0',neu:1},
 {k:'shuk',n:'הכול בשקל!',d:'שני פירות זהים הופכים לאחד גדול. ככה עד האבטיח.',w:2,t:'fun quest',p:'46% 60%',mb:1,q:'low',neu:1},
 {k:'hakol',n:'עם הכול',d:'כריך אחד, בלי גבול לגובה. הכול עניין של שיווי משקל.',w:2,t:'fast fun',p:'50% 50%',mb:1,q:'low',neu:1},
 {k:'gazoz',n:'גזוז',d:'מוזגים צבע על צבע עד שכל כוס יוצאת בטעם אחד.',w:2,t:'fun quest',p:'56% 50%',mb:1,q:'low',neu:1},
